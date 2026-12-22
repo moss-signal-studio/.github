@@ -2,13 +2,17 @@
 
 ![Зарянка на клавиатуре смотрит на зелёный курсор старого компьютера среди мха.](../images/forest-cursor.png)
 
-<img align="left" src="../icons/moss/studio.png" width="34" height="34" alt="">
+<h1 align="center"> <a href="https://github.com/moss-signal-studio"><img src="../icons/moss/studio.png" alt="Moss & Signal Studio" width="64" valign="middle" /></a> Moss & Signal Studio </h1>
 
-# Moss & Signal Studio
+<p align="center">
+  <a href="../README.md">English</a> · Русский
+</p>
 
-[English](../README.md) · Русский
+<p align="center">
+  <em>Где-то подо мхом всё ещё мигает зелёный курсор.</em>
+</p>
 
-*Где-то подо мхом всё ещё мигает зелёный курсор.*
+## О студии
 
 Мы — независимая анимационная студия. Здесь художники, инженеры и ИИ-агенты вместе создают миры и инструменты, которые помогают их оживить.
 
