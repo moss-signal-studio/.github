@@ -2,9 +2,15 @@
 
 ![A robin on the keyboard watches a green cursor on a moss-covered computer in the forest.](./images/forest-cursor.png)
 
-<img align="center" src="./icons/moss/studio.png" width="64" height="64" alt="">
+<h1 align="center"> <a href="https://github.com/moss-signal-studio"><img src="./icons/moss/studio.png" alt="Moss & Signal Studio" width="64" valign="middle" /></a> Moss & Signal Studio </h1>
 
-# Moss & Signal Studio
+<p align="center">
+  English · <a href="ru/README.md">Русский</a>
+</p>
+
+<p align="center">
+  <em>Somewhere under the moss, a green cursor is still blinking.</em>
+</p>
 
 English · [Русский](ru/README.md)
 
