@@ -2,7 +2,9 @@
 
 ![A robin on the keyboard watches a green cursor on a moss-covered computer in the forest.](./images/forest-cursor.png)
 
-# <img src="./icons/moss/studio.png" width="34" height="34" align="middle" alt=""> Moss & Signal Studio
+<img align="left" src="./icons/moss/studio.png" width="34" height="34" alt="">
+
+# Moss & Signal Studio
 
 English · [Русский](ru/README.md)
 

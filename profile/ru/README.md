@@ -2,7 +2,9 @@
 
 ![Зарянка на клавиатуре смотрит на зелёный курсор старого компьютера среди мха.](../images/forest-cursor.png)
 
-# <img src="../icons/moss/studio.png" width="34" height="34" align="middle" alt=""> Moss & Signal Studio
+<img align="left" src="../icons/moss/studio.png" width="34" height="34" alt="">
+
+# Moss & Signal Studio
 
 [English](../README.md) · Русский
 
