@@ -8,13 +8,7 @@
   English · <a href="ru/README.md">Русский</a>
 </p>
 
-<p align="center">
-  <em>Somewhere under the moss, a green cursor is still blinking.</em>
-</p>
-
-English · [Русский](ru/README.md)
-
-*Somewhere under the moss, a green cursor is still blinking.*
+## About us
 
 We’re an independent animation studio. Artists, engineers and AI agents work together here to build worlds and the tools that bring them to life.
 
